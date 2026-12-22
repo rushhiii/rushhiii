@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="212" viewBox="0 0 330 212" role="img" aria-labelledby="t">
+  <title id="t">Terminal: whoami prints Rushi, CS student at TMU, Toronto. ls ~/projects lists scriptablehub, viora, klyvanta-docs and bashfolio. cat next.txt prints rebuilding my portfolio.</title>
+  <style>
+    text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; white-space: pre; }
+    .p { fill: #9fffb3; }
+    .c { fill: #e0fbfc; }
+    .o { fill: #aab6bd; }
+    .d { fill: #8be9fd; }
+    .type { clip-path: inset(-6px 100% -6px 0); animation: type var(--dur) steps(var(--n)) var(--at) forwards; }
+    .show { opacity: 0; animation: show 1ms var(--at) forwards; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes type { to { clip-path: inset(-6px -24px -6px 0); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .type { clip-path: none; animation: none; }
+      .show { opacity: 1; animation: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+  <rect width="330" height="212" rx="10" fill="#1a1a1a"/>
+  <g transform="translate(18 32)">
+    <text class="type" style="--n:18;--dur:.9s;--at:.4s"><tspan class="p">rushhiii:~➤ </tspan><tspan class="c">whoami</tspan></text>
+    <text class="o show" y="20" style="--at:1.5s">Rushi, CS student at TMU, Toronto</text>
+
+    <text class="type" y="48" style="--n:25;--dur:1.1s;--at:2.1s"><tspan class="p">rushhiii:~➤ </tspan><tspan class="c">ls ~/projects</tspan></text>
+    <text class="d show" y="68" style="--at:3.4s">scriptablehub   viora</text>
+    <text class="d show" y="86" style="--at:3.4s">klyvanta-docs   bashfolio</text>
+
+    <text class="type" y="114" style="--n:24;--dur:1.1s;--at:4s"><tspan class="p">rushhiii:~➤ </tspan><tspan class="c">cat next.txt</tspan></text>
+    <text class="o show" y="134" style="--at:5.3s">rebuilding my portfolio</text>
+
+    <text class="show" y="162" style="--at:5.9s"><tspan class="p">rushhiii:~➤ </tspan><tspan class="c cursor">▋</tspan></text>
+  </g>
+</svg>

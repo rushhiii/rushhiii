@@ -21,7 +21,10 @@
 
 ## About me
 
-<img align="right" width="180" src="./assets/temp/hollow-knight-knight.gif" alt="" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/blank.svg">
+  <img align="right" src="./assets/terminal.svg" alt="A terminal typing whoami, ls ~/projects and cat next.txt" />
+</picture>
 
 - Currently building ScriptableHub, Viora and KlyvantaDocs. My portfolio is next.
 - Passionate about full-stack development, AI/ML, and building tools that automate and inspire
