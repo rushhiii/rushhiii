@@ -16,7 +16,7 @@
 
 <div align="center" style="display:flex;justify-content:center;gap:3px;">
   <a style="display:block;" href="https://github.com/rushhiii">
-    <img height="32" width="auto" src="https://komarev.com/ghpvc/?username=rushhiii&label=Profile%20Views&color=000000&labelColor=1a1a1a&style=for-the-badge&abbreviated=true&refresh=1" alt="Profile Views" title="Total Profile Views"/></a>
+    <img height="32" width="auto" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=views&label=Profile%20Views&labelColor=555&color=000000&abbreviated=true" alt="Profile Views" title="Total Profile Views"/></a>
   <!-- <a style="display:block;" href="https://api.github-star-counter.workers.dev/user/rushhiii"> -->
   <a style="display:block;" href="https://github.com/rushhiii?tab=repositories&q=&type=&language=&sort=stargazers">
     <img height="32" width="auto" alt="Total Stars" title="Total Stars Earned" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=stars&labelColor=e0fbfc&color=000000&logoColor=000000" /></a>
