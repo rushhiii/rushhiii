@@ -23,7 +23,7 @@
 
 <img align="right" width="180" src="./assets/temp/hollow-knight-knight.gif" alt="" />
 
-- Currently building ScriptableHub, Viora and KlyvantaDocs, each with its own live site
+- Currently building ScriptableHub, Viora and KlyvantaDocs. My portfolio is next.
 - Passionate about full-stack development, AI/ML, and building tools that automate and inspire
 - Exploring: C, C++, and UNIX
 
@@ -31,20 +31,21 @@
 
 <br clear="right">
 
-## What I'm building
+## Projects
 
-| Project | What it is |
-| :-- | :-- |
-| [**ScriptableHub**](https://scriptablehub.vercel.app)<br><sub>JavaScript, Next.js</sub><br><sub>[source](https://github.com/rushhiii/Scriptable-iOSWidgets)</sub> | Sixteen iPhone Home and Lock Screen widgets for the Scriptable app, with a docs site for each one. Data comes from Notion, Google Sheets, OpenWeather and GitHub. |
-| [**Viora**](https://viorastack.vercel.app)<br><sub>TypeScript, Next.js</sub><br><sub>[source](https://github.com/rushhiii/viora)</sub> | Twenty-one widgets for Notion pages: clocks, timers, calendars, habit trackers, weather. Every widget is a link you paste with `/embed`, and its settings live in that link. |
-| [**KlyvantaDocs**](https://klyvanta-docs.vercel.app)<br><sub>TypeScript, Next.js</sub><br><sub>[source](https://github.com/rushhiii/klyvanta-docs)</sub> | An open-source docs starter. Write Markdown, get a searchable site with four looks to choose from and an editor that commits for you. |
-| [**Portfolio**](https://rushii-portfolio.netlify.app)<br><sub>HTML, CSS, JavaScript</sub><br><sub>[source](https://github.com/rushhiii/portfolio)</sub> | My portfolio website, showcasing my web development projects. |
-| [**Bashfolio**](https://rushi-bashfolio.netlify.app)<br><sub>HTML, CSS, JavaScript</sub><br><sub>[source](https://github.com/rushhiii/bashfolio)</sub> | My portfolio as a terminal you explore by typing, with eight themes, tab completion and no build step. |
-| [**CyberEnsō**](https://cyberenso.vercel.app)<br><sub>JavaScript</sub><br><sub>[source](https://github.com/rushhiii/cyberenso)</sub> | A browser generator for drawing one ensō a day. |
-| [**rushhiii-cards**](https://rushhiii-cards.vercel.app)<br><sub>Node.js, Vercel</sub> | The card server behind every stat on this page: GitHub stats, streak, languages, contributions, badges and the quote. |
-| [**ScriptableDroid**](https://github.com/rushhiii/ScriptableDroid)<br><sub>Kotlin</sub> | JavaScript widgets and automation on Android, a Scriptable alternative built with Kotlin and Duktape. |
-
-<sub>Also here: a [LaTeX résumé template](https://github.com/rushhiii/Latex-Resume-Template).</sub>
+<p align="center">
+  <a href="https://github.com/rushhiii/Scriptable-iOSWidgets"><img height="150" alt="Scriptable-iOSWidgets" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=Scriptable-iOSWidgets&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
+  <a href="https://github.com/rushhiii/viora"><img height="150" alt="viora" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=viora&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rushhiii/klyvanta-docs"><img height="150" alt="klyvanta-docs" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=klyvanta-docs&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
+  <a href="https://github.com/rushhiii/bashfolio"><img height="150" alt="bashfolio" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=bashfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rushhiii/portfolio"><img height="150" alt="portfolio" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=portfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
+  <br>
+  <sub>Up next: rebuilding my portfolio.</sub>
+</p>
 
 ## Tools I use
 
@@ -61,6 +62,9 @@
 <p align="center">
   <img height="190" alt="Most used languages" src="https://rushhiii-cards.vercel.app/api/top-langs?username=rushhiii&layout=compact&theme=rushhiii&hide_border=true&border_radius=10&card_width=400&langs_count=8&cache_seconds=172800" />
   <img height="190" alt="Top contributions" src="https://rushhiii-cards.vercel.app/api/contributors?username=rushhiii&limit=5&combine_all_yearly_contributions=true&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=14400" />
+</p>
+<p align="center">
+  <img height="160" alt="A quote about programming" src="https://rushhiii-cards.vercel.app/api/quote?type=horizontal&theme=rushhiii&hide_border=true&border_radius=10" />
 </p>
 <p align="center">
   <img width="100%" alt="Contribution heatmap" src="./assets/github-heatmap.svg" />
@@ -89,10 +93,6 @@
     meaningful. I’m still learning, still growing — and still loving every moment of it.
   </p>
 </details>
-
-<p align="center">
-  <img height="160" alt="A quote about programming" src="https://rushhiii-cards.vercel.app/api/quote?type=horizontal&theme=rushhiii&hide_border=true&border_radius=10" />
-</p>
 
 <div align="center">
   <!-- FOOTER_BANNER -->
