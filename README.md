@@ -1,187 +1,70 @@
-  <!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&text=👋+I'm+Rushi+Patel&color=203a43&height=200&section=header&fontSize=50&fontColor=ffffff&animation=twinkling" /> -->
-
 <div align="center">
   <!-- HEADER_BANNER -->
   <img width="100%" src="./assets/banner/winter_woods.gif" />
   <!-- HEADER_BANNER_END -->
 </div>
 
-<!-- <img style="max-width:100%;display:inline-block;" src="./assets/crescent_lake.gif"> -->
-
-<!-- <img align="center" style="display:inline-block;" src="./assets/banner/maybe/crescent_lake_greenwash.gif"> -->
-
-<br>
-
-<!-- <h1 align="center">👋 I'm Rushi Patel</h1> -->
-
-<div align="center" style="display:flex;justify-content:center;gap:3px;">
-  <a style="display:block;" href="https://github.com/rushhiii">
-    <img height="32" width="auto" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=views&label=Profile%20Views&labelColor=555&color=000000&abbreviated=true" alt="Profile Views" title="Total Profile Views"/></a>
-  <!-- <a style="display:block;" href="https://api.github-star-counter.workers.dev/user/rushhiii"> -->
-  <a style="display:block;" href="https://github.com/rushhiii?tab=repositories&q=&type=&language=&sort=stargazers">
-    <img height="32" width="auto" alt="Total Stars" title="Total Stars Earned" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=stars&labelColor=e0fbfc&color=000000&logoColor=000000" /></a>
-<a style="display:block;" href="https://github.com/rushhiii?tab=repositories&q=&type=source&language=&sort=stargazers">
-    <img height="31" width="auto" alt="Total Forkes" title="Total Repos Forked" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=forks&labelColor=e0fbfc&color=000000&logoColor=000000" /></a>
-  <a style="display:block;" href="https://github.com/rushhiii?tab=followers">
-    <!-- <img width="130px" alt="Followers" title="GitHub Followers" src="https://custom-icon-badges.demolab.com/github/followers/rushhiii?color=e0fbfc&labelColor=1a1a1a&style=for-the-badge&logo=person-add&label=Followers&logoColor=e0fbfc" /> -->
-      <img height="32" width="auto" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=followers&labelColor=gray&color=000000&logoColor=e0fbfc" alt="Followers" title="GitHub Followers" /></a>
-</div>
-
-
-<h2>
-  About Me
-</h2> 
-
-<div>
-  <!-- <div align="right" width="350px"> -->
-  <!-- <div align="right" width="50%"> -->
-  <img align="right" width=320 src="./assets/temp/hollow-knight-knight.gif" alt="Side ele" />
-  <!-- <div align="left" width="350px"> -->
-  <div align="left">
-    <ul>
-      <li>2nd Year Computer Science Student at Toronto Metropolitan University</li>
-      <li>Currently working on developing my programming skills</li>
-      <li>Passionate about full-stack development, AI/ML, and building tools that automate and inspire</li>
-      <li>Exploring: C, C++, and UNIX</li>
-      <li>Perfection isn't the goal. Precision is.</li>
-    </ul>
-  </div>
-
-</div>
-
-<br>
-
-
-
-<div align="left">
-  <a href="mailto:rushiofficial1205@gmail.com">
-    <img width="48px" src="https://play-lh.googleusercontent.com/MaRCSacmqLlbSST5m_sJUb_tE9pTresHYgwpd4gInpcj_NVGbjLCnTe96Yx5zz893bA=w480-h960" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/rushhiii" target="_blank" rel="noopener noreferrer">
-    <img width="48px" src="./assets/linkedin.png" alt="LinkedIn" /></a>
-  <a href="https://rushi-bashfolio.netlify.app" target="_blank">
-    <img width="48px"
-      src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/a8/f0/64a8f040-e207-e01a-f2e3-2e5d75c68447/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/350x350.png?"
-      alt="terminal" /></a>
-  <!-- <a href="https://www.instagram.com/the.tirth12" target="_blank">
-    <img width="48px" src="./assets/insta_plain.png" alt="Instagram" />
-  </a> -->
-
-</div>
-
-<!-- <h2>🏆 GitHub Trophy</h2>
-<div align="center" style="display:flex;gap:10px;">
-
-  <img style="width:100%;" src="https://github-profile-trophy.vercel.app/?username=rushhiii&theme=nord" />
-
-</div> -->
-
-<!-- 🧩🔮🕶️⚙️⛓️📚 -->
-<h2>Languages & tools I Have placed My Hands On</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,vscode,eclipse,github,git" /><br>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,mysql,dotnet" /><br>
-  <img src="https://skillicons.dev/icons?i=figma,bash,powershell,nodejs,ubuntu,vercel,netlify" /><br>
-  <img src="https://skillicons.dev/icons?i=,,flask,bootstrap,react,," /><br>
+  I'm Rushi, a computer science student at Toronto Metropolitan University.<br>
+  I build small tools for the places I already work: iPhone widgets, Notion widgets, docs sites, and a portfolio you explore by typing.
 </p>
 
-<br>
+<p align="center">
+  <a href="https://rushii-portfolio.netlify.app"><img height="28" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e0fbfc?style=for-the-badge&logo=netlify&logoColor=1a1a1a" /></a>&nbsp;<a href="https://rushi-bashfolio.netlify.app"><img height="28" alt="Bashfolio" src="https://img.shields.io/badge/Bashfolio-1a1a1a?style=for-the-badge&logo=gnubash&logoColor=e0fbfc" /></a>
+  <a href="https://www.linkedin.com/in/rushhiii"><img height="28" alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-1a1a1a?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2UwZmJmYyIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDY0IDIuMDY0IDAgMSAxIDAtNC4xMjggMi4wNjQgMi4wNjQgMCAwIDEgMCA0LjEyOHptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" /></a>&nbsp;<a href="mailto:rushiofficial1205@gmail.com"><img height="28" alt="Email" title="Email" src="https://img.shields.io/badge/-1a1a1a?style=for-the-badge&logo=gmail&logoColor=e0fbfc" /></a>
+</p>
 
+<p align="center">
+  <a href="https://github.com/rushhiii"><img height="28" alt="Profile views" title="Profile views" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=views&label=Profile%20Views&labelColor=1a1a1a&color=2b3032&abbreviated=true" /></a>&nbsp;<a href="https://github.com/rushhiii?tab=repositories&sort=stargazers"><img height="28" alt="Stars" title="Stars earned" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=stars&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc" /></a>
+  <a href="https://github.com/rushhiii?tab=repositories&type=source&sort=stargazers"><img height="28" alt="Forks" title="Forks of my repos" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=forks&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc" /></a>&nbsp;<a href="https://github.com/rushhiii?tab=followers"><img height="28" alt="Followers" title="Followers" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=followers&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc" /></a>
+</p>
 
-<!-- <h2>🏆 GitHub Trophy</h2>
-<div align="center" style="display:flex;gap:10px;">
+## About me
 
-  <img style="width:100%;" src="https://github-profile-trophy.vercel.app/?username=rushhiii&theme=nord" />
+<img align="right" width="180" src="./assets/temp/hollow-knight-knight.gif" alt="" />
 
-</div> -->
+- Currently building ScriptableHub, Viora and KlyvantaDocs, each with its own live site
+- Passionate about full-stack development, AI/ML, and building tools that automate and inspire
+- Exploring: C, C++, and UNIX
 
+> Perfection isn't the goal. Precision is.
 
-<h2>
-  GitHub Status
-</h2>
+<br clear="right">
 
-<div align="center" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;"> 
+## What I'm building
 
-<img height="150" src="https://rushhiii-cards.vercel.app/api?username=rushhiii&count_private=true&show_icons=true&include_all_commits=true&rank_icon=github&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=86400" alt="GitHub stats" />
-<img height="150" src="https://rushhiii-cards.vercel.app/api/streak?user=rushhiii&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=10800" alt="Contribution streak" />
-<img height="150" src="https://rushhiii-cards.vercel.app/api/top-langs?username=rushhiii&layout=compact&theme=rushhiii&hide_border=true&border_radius=10&card_width=350&cache_seconds=172800" alt="Most used languages" />
+| Project | What it is |
+| :-- | :-- |
+| [**ScriptableHub**](https://scriptablehub.vercel.app)<br><sub>JavaScript, Next.js</sub><br><sub>[source](https://github.com/rushhiii/Scriptable-iOSWidgets)</sub> | Sixteen iPhone Home and Lock Screen widgets for the Scriptable app, with a docs site for each one. Data comes from Notion, Google Sheets, OpenWeather and GitHub. |
+| [**Viora**](https://viorastack.vercel.app)<br><sub>TypeScript, Next.js</sub><br><sub>[source](https://github.com/rushhiii/viora)</sub> | Twenty-one widgets for Notion pages: clocks, timers, calendars, habit trackers, weather. Every widget is a link you paste with `/embed`, and its settings live in that link. |
+| [**KlyvantaDocs**](https://klyvanta-docs.vercel.app)<br><sub>TypeScript, Next.js</sub><br><sub>[source](https://github.com/rushhiii/klyvanta-docs)</sub> | An open-source docs starter. Write Markdown, get a searchable site with four looks to choose from and an editor that commits for you. |
+| [**Portfolio**](https://rushii-portfolio.netlify.app)<br><sub>HTML, CSS, JavaScript</sub><br><sub>[source](https://github.com/rushhiii/portfolio)</sub> | My portfolio website, showcasing my web development projects. |
+| [**Bashfolio**](https://rushi-bashfolio.netlify.app)<br><sub>HTML, CSS, JavaScript</sub><br><sub>[source](https://github.com/rushhiii/bashfolio)</sub> | My portfolio as a terminal you explore by typing, with eight themes, tab completion and no build step. |
+| [**CyberEnsō**](https://cyberenso.vercel.app)<br><sub>JavaScript</sub><br><sub>[source](https://github.com/rushhiii/cyberenso)</sub> | A browser generator for drawing one ensō a day. |
+| [**rushhiii-cards**](https://rushhiii-cards.vercel.app)<br><sub>Node.js, Vercel</sub> | The card server behind every stat on this page: GitHub stats, streak, languages, contributions, badges and the quote. |
+| [**ScriptableDroid**](https://github.com/rushhiii/ScriptableDroid)<br><sub>Kotlin</sub> | JavaScript widgets and automation on Android, a Scriptable alternative built with Kotlin and Duktape. |
 
-</div>
+<sub>Also here: a [LaTeX résumé template](https://github.com/rushhiii/Latex-Resume-Template).</sub>
 
-<h2>
-  Best Repositories
-</h2>
+## Tools I use
 
-<div align="center" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+<p align="center">
+  <img alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, HTML, CSS, Python, Flask, Java, C, C++, Kotlin, MySQL, Bash, PowerShell, Linux, Git, GitHub, GitHub Actions, Vercel, Netlify, Notion, Figma, LaTeX, VS Code" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,html,css,python,flask,java,c,cpp,kotlin,mysql,bash,powershell,linux,git,github,githubactions,vercel,netlify,notion,figma,latex,vscode&perline=9" />
+</p>
 
-  <a href="https://github.com/rushhiii/Scriptable-iOSWidgets"><img src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=Scriptable-iOSWidgets&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="Scriptable-iOSWidgets" /></a>
-  <a href="https://github.com/rushhiii/portfolio"><img src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=portfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="portfolio" /></a>
-  <a href="https://github.com/rushhiii/bashfolio"><img src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=bashfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="bashfolio" /></a>
+## On GitHub
 
-</div>
-
-
-
-<h2>
-  Tech Stack
-</h2>
-
-<div align="center">
-
-  <!-- Programming Languages -->
-  <!-- <h3>Programming Languages</h3> -->
-  <img src="https://img.shields.io/badge/-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CSS3-blue.svg?style=for-the-badge&logo=data:image/svg%2bxml;base64,PCFET0NUWVBFIHN2ZyBQVUJMSUMgIi0vL1czQy8vRFREIFNWRyAxLjEvL0VOIiAiaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkIj4KDTwhLS0gVXBsb2FkZWQgdG86IFNWRyBSZXBvLCB3d3cuc3ZncmVwby5jb20sIFRyYW5zZm9ybWVkIGJ5OiBTVkcgUmVwbyBNaXhlciBUb29scyAtLT4KPHN2ZyBmaWxsPSIjZmZmZmZmIiB3aWR0aD0iODAwcHgiIGhlaWdodD0iODAwcHgiIHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgoNPGcgaWQ9IlNWR1JlcG9fYmdDYXJyaWVyIiBzdHJva2Utd2lkdGg9IjAiLz4KDTxnIGlkPSJTVkdSZXBvX3RyYWNlckNhcnJpZXIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgoNPGcgaWQ9IlNWR1JlcG9faWNvbkNhcnJpZXIiPiA8dGl0bGU+Y3NzMzwvdGl0bGU+IDxwYXRoIGQ9Ik0yNC4yMzUgNi41MTlsLTE2LjQ3LTAuMDA0IDAuMjY2IDMuMjc3IDEyLjY1MyAwLjAwMi0wLjMxOSAzLjM5NGgtOC4yOThsMC4zIDMuMjE1aDcuNzI1bC0wLjQ1NyA0LjQwMy0zLjYzNiAxLjAwNS0zLjY5NC0xLjAxMi0wLjIzNS0yLjYzN2gtMy4yNjJsMC4zNjIgNC44MTcgNi44MjkgMi4xMjggNi43MTQtMS45MTIgMS41MjEtMTYuNjc1ek0yLjg3OSAxLjAwNGgyNi4yNDJsLTIuMzg3IDI2Ljk0Ni0xMC43NjMgMy4wNDUtMTAuNzAzLTMuMDQ3eiIvPiA8L2c+Cg08L3N2Zz4=&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <!-- Frameworks & Libraries -->
-  <!-- <h3>Frameworks & Libraries:</h3> -->
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <!-- Tools & IDEs -->
-  <!-- <h3>Tools & IDEs:</h3> -->
-  <img src="https://custom-icon-badges.demolab.com/badge/VSCode-0078d7.svg?style=for-the-badge&logo=vsc&logoColor=white">
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" />
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
-  <img src="https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=terminal&logoColor=white" />
-  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <!-- Deployment & Hosting -->
-  <!-- <h3>Deployment & Hosting:</h3> -->
-  <img src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7"
-    alt="Netlify" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" />
-
-
-</div>
-
-<br>
-
-<h2>
-  Top Contributions & Dev Quote
-</h2>
-<div align="center" style="display:flex;gap:5px;">
-
-  <img height="240" src="https://rushhiii-cards.vercel.app/api/contributors?username=rushhiii&limit=5&combine_all_yearly_contributions=true&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=14400" alt="Top contributions">
-  <img height="240" src="https://rushhiii-cards.vercel.app/api/quote?type=vertical&theme=rushhiii&hide_border=true&border_radius=10" alt="Quotes">
-
-</div>
-
-<br>
-
-<h2>
-  Contribution Heatmap
-</h2>
-
-<div align="center">
-  <img src="./assets/github-heatmap.svg" alt="GitHub Heatmap" width="100%" />
-</div>
+<p align="center">
+  <img height="160" alt="GitHub stats" src="https://rushhiii-cards.vercel.app/api?username=rushhiii&count_private=true&show_icons=true&include_all_commits=true&rank_icon=github&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=86400" />
+  <img height="160" alt="Contribution streak" src="https://rushhiii-cards.vercel.app/api/streak?user=rushhiii&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=10800" />
+</p>
+<p align="center">
+  <img height="190" alt="Most used languages" src="https://rushhiii-cards.vercel.app/api/top-langs?username=rushhiii&layout=compact&theme=rushhiii&hide_border=true&border_radius=10&card_width=400&langs_count=8&cache_seconds=172800" />
+  <img height="190" alt="Top contributions" src="https://rushhiii-cards.vercel.app/api/contributors?username=rushhiii&limit=5&combine_all_yearly_contributions=true&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=14400" />
+</p>
+<p align="center">
+  <img width="100%" alt="Contribution heatmap" src="./assets/github-heatmap.svg" />
+</p>
 
 <details>
   <summary>My Coding Journey</summary>
@@ -207,7 +90,9 @@
   </p>
 </details>
 
-<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=203a43&height=200&section=footer" /> -->
+<p align="center">
+  <img height="160" alt="A quote about programming" src="https://rushhiii-cards.vercel.app/api/quote?type=horizontal&theme=rushhiii&hide_border=true&border_radius=10" />
+</p>
 
 <div align="center">
   <!-- FOOTER_BANNER -->
