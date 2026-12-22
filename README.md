@@ -19,12 +19,12 @@
     <img height="32" width="auto" src="https://komarev.com/ghpvc/?username=rushhiii&label=Profile%20Views&color=000000&labelColor=1a1a1a&style=for-the-badge&abbreviated=true&refresh=1" alt="Profile Views" title="Total Profile Views"/></a>
   <!-- <a style="display:block;" href="https://api.github-star-counter.workers.dev/user/rushhiii"> -->
   <a style="display:block;" href="https://github.com/rushhiii?tab=repositories&q=&type=&language=&sort=stargazers">
-    <img height="32" width="auto" alt="Total Stars" title="Total Stars Earned" src="https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=star&color=000000&labelColor=e0fbfc&logoColor=000000&label=Stars&style=for-the-badge&query=%24.stars&refresh=1&url=https://api.github-star-counter.workers.dev/user/rushhiii" /></a>
+    <img height="32" width="auto" alt="Total Stars" title="Total Stars Earned" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=stars&labelColor=e0fbfc&color=000000&logoColor=000000" /></a>
 <a style="display:block;" href="https://github.com/rushhiii?tab=repositories&q=&type=source&language=&sort=stargazers">
-    <img height="31" width="auto" alt="Total Forkes" title="Total Repos Forked" src="https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=fork&color=000000&labelColor=e0fbfc&logoColor=000000&label=Forks&style=for-the-badge&query=%24.forks&refresh=0&url=https://api.github-star-counter.workers.dev/user/rushhiii" /></a>
+    <img height="31" width="auto" alt="Total Forkes" title="Total Repos Forked" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=forks&labelColor=e0fbfc&color=000000&logoColor=000000" /></a>
   <a style="display:block;" href="https://github.com/rushhiii?tab=followers">
     <!-- <img width="130px" alt="Followers" title="GitHub Followers" src="https://custom-icon-badges.demolab.com/github/followers/rushhiii?color=e0fbfc&labelColor=1a1a1a&style=for-the-badge&logo=person-add&label=Followers&logoColor=e0fbfc" /> -->
-      <img height="32" width="auto" src="https://custom-icon-badges.herokuapp.com/github/followers/rushhiii?color=000000&labelColor=gray&style=for-the-badge&logo=person-add&label=Followers&logoColor=e0fbfc&cacheSeconds=3600" /></a>
+      <img height="32" width="auto" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=followers&labelColor=gray&color=000000&logoColor=e0fbfc" alt="Followers" title="GitHub Followers" /></a>
 </div>
 
 
@@ -169,7 +169,7 @@
 <div align="center" style="display:flex;gap:5px;">
 
   <img height="240" src="https://rushhiii-cards.vercel.app/api/contributors?username=rushhiii&limit=5&combine_all_yearly_contributions=true&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=14400" alt="Top contributions">
-  <img height="240" src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark&backgroundColor=1a1a1a&quoteColor=e0fbfc&authorColor=e0fbfc&symbolColor=e0fbfc&border_radius=10" alt="Quotes">
+  <img height="240" src="https://rushhiii-cards.vercel.app/api/quote?type=vertical&theme=rushhiii&hide_border=true&border_radius=10" alt="Quotes">
 
 </div>
 
