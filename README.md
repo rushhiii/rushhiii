@@ -101,9 +101,9 @@
 
 <div align="center" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;"> 
 
-<img height="150" src="https://readme-cards-five.vercel.app/api?username=rushhiii&count_private=true&show_icons=true&include_all_commits=true&theme=nord&bg_color=1a1a2e&title_color=ffd700&text_color=ffffff&icon_color=00bfff&ring_color=00bfff&hide_border=true&border_radius=10&cache_seconds=86400" alt="GitHub stats" />
-<img height="150" src="https://readme-cards-five.vercel.app/api/streak?user=rushhiii&theme=merko&hide_border=true&border_radius=10&background=1a1a2e&ring=00bfff&fire=ffd700&currStreakLabel=ffd700&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff&cache_seconds=10800" alt="Contribution streak" />
-<img height="150" src="https://readme-cards-five.vercel.app/api/top-langs?username=rushhiii&layout=compact&theme=merko&hide_border=true&border_radius=10&bg_color=1a1a2e&title_color=ffd700&text_color=ffffff&card_width=350&cache_seconds=172800" alt="Most used languages" />
+<img height="150" src="https://rushhiii-cards.vercel.app/api?username=rushhiii&count_private=true&show_icons=true&include_all_commits=true&rank_icon=github&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=86400" alt="GitHub stats" />
+<img height="150" src="https://rushhiii-cards.vercel.app/api/streak?user=rushhiii&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=10800" alt="Contribution streak" />
+<img height="150" src="https://rushhiii-cards.vercel.app/api/top-langs?username=rushhiii&layout=compact&theme=rushhiii&hide_border=true&border_radius=10&card_width=350&cache_seconds=172800" alt="Most used languages" />
 
 </div>
 
@@ -113,9 +113,9 @@
 
 <div align="center" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
 
-  <a href="https://github.com/rushhiii/Scriptable-iOSWidgets"><img src="https://readme-cards-five.vercel.app/api/pin?username=rushhiii&repo=Scriptable-iOSWidgets&bg_color=1a1a2e&title_color=ffd700&text_color=ffffff&icon_color=00bfff&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="Scriptable-iOSWidgets" /></a>
-  <a href="https://github.com/rushhiii/portfolio"><img src="https://readme-cards-five.vercel.app/api/pin?username=rushhiii&repo=portfolio&bg_color=1a1a2e&title_color=ffd700&text_color=ffffff&icon_color=00bfff&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="portfolio" /></a>
-  <a href="https://github.com/rushhiii/bashfolio"><img src="https://readme-cards-five.vercel.app/api/pin?username=rushhiii&repo=bashfolio&bg_color=1a1a2e&title_color=ffd700&text_color=ffffff&icon_color=00bfff&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="bashfolio" /></a>
+  <a href="https://github.com/rushhiii/Scriptable-iOSWidgets"><img src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=Scriptable-iOSWidgets&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="Scriptable-iOSWidgets" /></a>
+  <a href="https://github.com/rushhiii/portfolio"><img src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=portfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="portfolio" /></a>
+  <a href="https://github.com/rushhiii/bashfolio"><img src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=bashfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" alt="bashfolio" /></a>
 
 </div>
 
@@ -168,8 +168,8 @@
 </h2>
 <div align="center" style="display:flex;gap:5px;">
 
-  <img height="240" src="https://readme-cards-five.vercel.app/api/contributors?username=rushhiii&limit=5&combine_all_yearly_contributions=true&hide_border=true&border_radius=10&bg_color=1a1a2e&title_color=ffd700&text_color=ffffff&icon_color=00bfff&cache_seconds=14400" alt="Top contributions">
-  <img height="240" src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark&backgroundColor=1a1a2e&quoteColor=ffffff&authorColor=ffd700&symbolColor=00bfff&border_radius=10" alt="Quotes">
+  <img height="240" src="https://rushhiii-cards.vercel.app/api/contributors?username=rushhiii&limit=5&combine_all_yearly_contributions=true&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=14400" alt="Top contributions">
+  <img height="240" src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark&backgroundColor=1a1a1a&quoteColor=e0fbfc&authorColor=e0fbfc&symbolColor=e0fbfc&border_radius=10" alt="Quotes">
 
 </div>
 
