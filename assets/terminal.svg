@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="330" height="212" viewBox="0 0 330 212" role="img" aria-labelledby="t">
-  <title id="t">Terminal: whoami prints Rushi, CS student at TMU, Toronto. ls ~/projects lists scriptablehub, viora, klyvanta-docs and bashfolio. cat next.txt prints rebuilding my portfolio.</title>
+  <title id="t">Terminal: whoami prints Rushi, CS student at TMU, Toronto. ls ~/projects lists scriptablehub, viora, klyvanta-docs and bashfolio. cat live.txt prints rushhiii.vercel.app.</title>
   <style>
     text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; white-space: pre; }
     .p { fill: #9fffb3; }
@@ -27,8 +27,8 @@
     <text class="d show" y="68" style="--at:3.4s">scriptablehub   viora</text>
     <text class="d show" y="86" style="--at:3.4s">klyvanta-docs   bashfolio</text>
 
-    <text class="type" y="114" style="--n:24;--dur:1.1s;--at:4s"><tspan class="p">rushhiii:~➤ </tspan><tspan class="c">cat next.txt</tspan></text>
-    <text class="o show" y="134" style="--at:5.3s">rebuilding my portfolio</text>
+    <text class="type" y="114" style="--n:24;--dur:1.1s;--at:4s"><tspan class="p">rushhiii:~➤ </tspan><tspan class="c">cat live.txt</tspan></text>
+    <text class="o show" y="134" style="--at:5.3s">rushhiii.vercel.app</text>
 
     <text class="show" y="162" style="--at:5.9s"><tspan class="p">rushhiii:~➤ </tspan><tspan class="c cursor">▋</tspan></text>
   </g>

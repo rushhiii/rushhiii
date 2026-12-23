@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rushii-portfolio.netlify.app"><img height="28" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e0fbfc?style=for-the-badge&logo=netlify&logoColor=1a1a1a" /></a>&nbsp;<a href="https://rushi-bashfolio.netlify.app"><img height="28" alt="Bashfolio" src="https://img.shields.io/badge/Bashfolio-1a1a1a?style=for-the-badge&logo=gnubash&logoColor=e0fbfc" /></a>
+  <a href="https://rushhiii.vercel.app"><img height="28" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-e0fbfc?style=for-the-badge&logo=vercel&logoColor=1a1a1a" /></a>&nbsp;<a href="https://rushi-bashfolio.netlify.app"><img height="28" alt="Bashfolio" src="https://img.shields.io/badge/Bashfolio-1a1a1a?style=for-the-badge&logo=gnubash&logoColor=e0fbfc" /></a>
   <a href="https://www.linkedin.com/in/rushhiii"><img height="28" alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-1a1a1a?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2UwZmJmYyIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDY0IDIuMDY0IDAgMSAxIDAtNC4xMjggMi4wNjQgMi4wNjQgMCAwIDEgMCA0LjEyOHptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" /></a>&nbsp;<a href="mailto:rushiofficial1205@gmail.com"><img height="28" alt="Email" title="Email" src="https://img.shields.io/badge/-1a1a1a?style=for-the-badge&logo=gmail&logoColor=e0fbfc" /></a>
 </p>
 
@@ -23,10 +23,10 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/blank.svg">
-  <img align="right" src="./assets/terminal.svg" alt="A terminal typing whoami, ls ~/projects and cat next.txt" />
+  <img align="right" src="./assets/terminal.svg" alt="A terminal typing whoami, ls ~/projects and cat live.txt" />
 </picture>
 
-- Currently building ScriptableHub, Viora and KlyvantaDocs. My portfolio is next.
+- Currently building ScriptableHub, Viora and KlyvantaDocs. My new portfolio is at [rushhiii.vercel.app](https://rushhiii.vercel.app).
 - Passionate about full-stack development, AI/ML, and building tools that automate and inspire
 - Exploring: C, C++, and UNIX
 
@@ -47,7 +47,7 @@
 <p align="center">
   <a href="https://github.com/rushhiii/portfolio"><img height="150" alt="portfolio" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=portfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
   <br>
-  <sub>Up next: rebuilding my portfolio.</sub>
+  <sub>My portfolio is one sentence: <a href="https://rushhiii.vercel.app">rushhiii.vercel.app</a></sub>
 </p>
 
 ## Tools I use
