@@ -39,12 +39,12 @@
 <p align="center">
   <a href="https://github.com/rushhiii/Scriptable-iOSWidgets"><img height="150" alt="Scriptable-iOSWidgets" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=Scriptable-iOSWidgets&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
   <a href="https://github.com/rushhiii/viora"><img height="150" alt="viora" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=viora&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
-</p>
-<p align="center">
+<!-- </p> -->
+<!-- <p align="center"> -->
   <a href="https://github.com/rushhiii/klyvanta-docs"><img height="150" alt="klyvanta-docs" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=klyvanta-docs&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
   <a href="https://github.com/rushhiii/bashfolio"><img height="150" alt="bashfolio" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=bashfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
-</p>
-<p align="center">
+<!-- </p> -->
+<!-- <p align="center"> -->
   <a href="https://github.com/rushhiii/portfolio"><img height="150" alt="portfolio" src="https://rushhiii-cards.vercel.app/api/pin?username=rushhiii&repo=portfolio&theme=rushhiii&hide_border=true&border_radius=10&description_lines_count=7&cache_seconds=86400" /></a>
   <br>
   <sub>My portfolio is one sentence: <a href="https://rushhiii.vercel.app">rushhiii.vercel.app</a></sub>
@@ -61,15 +61,15 @@
 <p align="center">
   <img height="160" alt="GitHub stats" src="https://rushhiii-cards.vercel.app/api?username=rushhiii&count_private=true&show_icons=true&include_all_commits=true&rank_icon=github&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=86400" />
   <img height="160" alt="Contribution streak" src="https://rushhiii-cards.vercel.app/api/streak?user=rushhiii&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=10800" />
-</p>
-<p align="center">
+<!-- </p> -->
+<!-- <p align="center"> -->
   <img height="190" alt="Most used languages" src="https://rushhiii-cards.vercel.app/api/top-langs?username=rushhiii&layout=compact&theme=rushhiii&hide_border=true&border_radius=10&card_width=400&langs_count=8&cache_seconds=172800" />
   <img height="190" alt="Top contributions" src="https://rushhiii-cards.vercel.app/api/contributors?username=rushhiii&limit=5&combine_all_yearly_contributions=true&theme=rushhiii&hide_border=true&border_radius=10&cache_seconds=14400" />
-</p>
-<p align="center">
+<!-- </p> -->
+<!-- <p align="center"> -->
   <img height="160" alt="A quote about programming" src="https://rushhiii-cards.vercel.app/api/quote?type=horizontal&theme=rushhiii&hide_border=true&border_radius=10" />
-</p>
-<p align="center">
+<!-- </p> -->
+<!-- <p align="center"> -->
   <img width="100%" alt="Contribution heatmap" src="./assets/github-heatmap.svg" />
 </p>
 
