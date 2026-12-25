@@ -21,7 +21,7 @@
 
 ## About me
 
-<a href="https://rushhiii-cards.vercel.app/api/terminal?username=rushhiii&repos=Scriptable-iOSWidgets:scriptablehub,viora,klyvanta-docs,bashfolio&bio=Rushi,%20CS%20student%20at%20TMU,%20Toronto&site=rushhiii.vercel.app&theme=rushhiii&hide_border=true&border_radius=10&open="><img ismap align="right" src="https://rushhiii-cards.vercel.app/api/terminal?username=rushhiii&repos=Scriptable-iOSWidgets:scriptablehub,viora,klyvanta-docs,bashfolio&bio=Rushi,%20CS%20student%20at%20TMU,%20Toronto&site=rushhiii.vercel.app&theme=rushhiii&hide_border=true&border_radius=10" alt="A terminal typing whoami, ls ~/projects and cat live.txt" /></a>
+<a href="https://rushhiii-cards.vercel.app/api/terminal?username=rushhiii&repos=Scriptable-iOSWidgets:scriptablehub,viora,klyvanta-docs,bashfolio&bio=Rushi,%20CS%20student%20at%20TMU,%20Toronto&site=rushhiii.vercel.app&theme=rushhiii&hide_border=true&border_radius=10&open="><img ismap align="right" src="https://rushhiii-cards.vercel.app/api/terminal?username=rushhiii&repos=Scriptable-iOSWidgets:scriptablehub,viora,klyvanta-docs,bashfolio&bio=Rushi,%20CS%20student%20at%20TMU,%20Toronto&site=rushhiii.vercel.app&theme=rushhiii&hide_border=true&border_radius=10" alt="A terminal typing whoami, ls ~/projects and cat live.txt" /></a><img width="240" height="1" alt="" src="./assets/blank.svg" />
 
 - Currently building ScriptableHub, Viora and KlyvantaDocs. My new portfolio is at [rushhiii.vercel.app](https://rushhiii.vercel.app).
 - Passionate about full-stack development, AI/ML, and building tools that automate and inspire
