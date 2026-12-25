@@ -15,16 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rushhiii"><img height="28" alt="Profile views" title="Profile views" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=views&label=Profile%20Views&labelColor=1a1a1a&color=2b3032&abbreviated=true" /></a>&nbsp;<a href="https://github.com/rushhiii?tab=repositories&sort=stargazers"><img height="28" alt="Stars" title="Stars earned" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=stars&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc" /></a>
+  <a href="https://github.com/rushhiii"><img height="28" alt="Profile views" title="Profile views" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=views&label=Profile%20Views&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc&abbreviated=true" /></a>&nbsp;<a href="https://github.com/rushhiii?tab=repositories&sort=stargazers"><img height="28" alt="Stars" title="Stars earned" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=stars&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc" /></a>
   <a href="https://github.com/rushhiii?tab=repositories&type=source&sort=stargazers"><img height="28" alt="Forks" title="Forks of my repos" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=forks&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc" /></a>&nbsp;<a href="https://github.com/rushhiii?tab=followers"><img height="28" alt="Followers" title="Followers" src="https://rushhiii-cards.vercel.app/api/badge?username=rushhiii&type=followers&labelColor=1a1a1a&color=2b3032&logoColor=e0fbfc" /></a>
 </p>
 
 ## About me
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/blank.svg">
-  <img align="right" src="./assets/terminal.svg" alt="A terminal typing whoami, ls ~/projects and cat live.txt" />
-</picture>
+<a href="https://rushhiii-cards.vercel.app/api/terminal?username=rushhiii&repos=Scriptable-iOSWidgets:scriptablehub,viora,klyvanta-docs,bashfolio&bio=Rushi,%20CS%20student%20at%20TMU,%20Toronto&site=rushhiii.vercel.app&theme=rushhiii&hide_border=true&border_radius=10&open="><img ismap align="right" src="https://rushhiii-cards.vercel.app/api/terminal?username=rushhiii&repos=Scriptable-iOSWidgets:scriptablehub,viora,klyvanta-docs,bashfolio&bio=Rushi,%20CS%20student%20at%20TMU,%20Toronto&site=rushhiii.vercel.app&theme=rushhiii&hide_border=true&border_radius=10" alt="A terminal typing whoami, ls ~/projects and cat live.txt" /></a>
 
 - Currently building ScriptableHub, Viora and KlyvantaDocs. My new portfolio is at [rushhiii.vercel.app](https://rushhiii.vercel.app).
 - Passionate about full-stack development, AI/ML, and building tools that automate and inspire
